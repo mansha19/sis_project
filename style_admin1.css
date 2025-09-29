@@ -1,0 +1,62 @@
+* {
+    padding: 0;
+    margin: 0;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+body {
+   background: url(asset/admin_background.png);
+    background-size: cover;
+}
+
+.login-form {
+    width: 400px;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    position: absolute;
+    color: rgb(254, 254, 255);
+}
+
+.login-form h1 {
+    font-size: 35px;
+    text-align: center;
+    text-transform: uppercase;
+    margin: 40px 0;
+}
+
+.login-form p {
+    font-size: 20px;
+    margin: 15px 0;
+}
+
+.login-form input {
+    font-size: 12px;
+    width: 100%;
+    padding: 10px 7px;
+    border: none;
+    outline: none;
+    border-radius: 5px;
+}
+
+.login-form input:hover {
+    background-color: wheat;
+    color: black;
+}
+
+.login-form button {
+    background-color: rgb(116, 211, 116);
+    font-size: 15px;
+    font-weight: bold;
+    margin: 30px 0;
+    padding: 8px 0px;
+    width: 50%;
+    border-radius: 3px;
+    border: 0;
+    cursor: pointer;
+}
+
+.login-form button:hover {
+    background-color: rgb(97, 240, 97);
+    color: black;
+}

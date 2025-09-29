@@ -1,0 +1,26 @@
+/* footer */
+
+.footer {
+    width: 100%;
+    text-align: center;
+    padding: 30px 0px;
+    background-color: rgb(19, 18, 18);
+}
+
+.footer h4 {
+    margin-bottom: 25px;
+    margin-top: 20px;
+    font-weight: bold;
+    color: white;
+}
+
+.footer p {
+    color: white;
+}
+
+.icons .fab {
+    color: rgb(240, 123, 40);
+    margin: 0 13px;
+    cursor: pointer;
+    padding: 18px 0px;
+}

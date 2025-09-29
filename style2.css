@@ -1,0 +1,28 @@
+.topnav {
+  background-color: rgb(250, 250, 250);
+  overflow: hidden;
+}
+
+/* Style the links inside the navigation bar */
+.topnav a {
+float: center;
+color: #070707;
+text-align: center;
+padding: 14px 16px;
+text-decoration: none;
+font-size: 17px;
+}
+
+/* Change the color of links on hover */
+.topnav a:hover {
+background-color: rgb(4, 4, 4);
+color: rgb(255, 140, 69);
+}
+
+
+/* Right-aligned section inside the top navigation */
+.topnav-right {
+float: right;
+color:#a52a2a;
+}
+

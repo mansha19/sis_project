@@ -1,0 +1,71 @@
+.form-main{
+	background: url(asset/admin_background.png);
+	background-repeat: no-repeat;
+	background-size: cover;
+	background-attachment: fixed;
+	}
+.form-box{
+    width: 700px;
+    height: 1380px;
+    color:black;
+    position: relative;
+    margin: 1% auto;
+	background-color: white;
+	/* background: fixed; */
+    /* background: url(asset/admin_background.webp); */
+    padding: 10px;
+    /* overflow: hidden; */
+}
+p{
+    margin: 0px 10 0px 10px;
+}
+h1{
+	color: white;
+	font-family: Verdana, Geneva, Tahoma, sans-serif;
+	font-weight: bold;
+	margin-top: 0px;
+}
+
+.input-group-register{
+    top: 40px;
+    position: absolute;
+    width: 600px;
+    transition: .5s;
+}
+.label{
+	font-variant:initial;
+	font-size: 28;
+	font-weight: bold;
+}
+.form_control{
+    width: 300px;
+	padding:7px 0;
+	margin:5px 0;
+	border-left:1;
+	border-top:1;
+	border-right:1;
+	border-bottom: 1px solid rgb(231, 36, 36);
+
+	/* background: transparent; */
+}
+.submit-button{
+
+    width: 70%;
+	padding: 10px 30px;
+	cursor: pointer;
+	display: block;
+	margin: auto;
+	background: #F3C693;
+	border: 0;
+	outline: none;
+	border-radius: 30px;
+}
+.submit-button:hover{
+	
+	background-color: rgb(196, 238, 147);
+}
+#register{
+    left: 40px;
+}
+
+
